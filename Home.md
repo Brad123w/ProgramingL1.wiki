@@ -1,1 +1,0 @@
-The game is a droper style game with bricks and a drop sprite with legs 
