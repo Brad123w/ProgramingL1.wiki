@@ -48,21 +48,9 @@ Array
                 colorRect(ball.ballXpos, ball.ballYpos, ball.BALL_SIZE, ball.BALL_SIZE, 'red');
             });
 
-Ball (hold multiple objects for enemy info)
+Ball (hold multiple objects for ball info)
 
 Object
-
-enemy
-
-Enemy variables
-
-enemyXpos,enemyYpos,
-
-enemySize,enemyXspeed
-
-,enemyYspeed
-
-Events
 
 Keydown // runs keyPressed function
 
