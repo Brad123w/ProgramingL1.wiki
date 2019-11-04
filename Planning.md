@@ -3,13 +3,52 @@ Planning:
 List of variables you will need (copy paste from your code but simplify = no numbers written in)
 
 Variables
-playerXpos, playerYpos, playerSize(Const) playerXspeed, playerYspeed
+        var name
+        var namePass
+        var gameRun
+        var diffculty
+        var diffcultyPass
+        var totalBalls
+        player vars
+        var paddleXpos
+        var paddleYpos
+        const PADDLE_WIDTH
+        const PADDLE_HEIGHT
+        var paddleXspeed 
+        const LEFT_KEY
+        const RIGHT_KEY
+        var leftKeyPressed
+        var rightKeyPressed
+        var startingpos
+        var ballCounter
+        var lives
+        var score
+        var balls
 
-gameRun = true // this is for running game and game over
 
 Array
+        function makeBalls() {
+            const BALL_SIZE = 20;
+            var ballXpos = Math.floor(Math.random() * (canvas.width - BALL_SIZE));
+            var ballYspeed = Math.floor(Math.random() * (10 - 3)) + 3;
+            var ballYpos = 0 - BALL_SIZE;
 
-Enemies (old muliple objects for enemy info)
+            var ball = {
+                BALL_SIZE: BALL_SIZE,
+                ballXpos: ballXpos,
+                ballYpos: ballYpos,
+                ballYspeed: ballYspeed
+            }
+
+            balls.push(ball);
+        }
+
+        function ballDraw() {
+            balls.forEach(function(ball, i) {
+                colorRect(ball.ballXpos, ball.ballYpos, ball.BALL_SIZE, ball.BALL_SIZE, 'red');
+            });
+
+Ball (hold multiple objects for enemy info)
 
 Object
 
