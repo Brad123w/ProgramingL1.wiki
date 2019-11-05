@@ -3,14 +3,18 @@ Evaluation:
 Describe 2 relevant implications
 
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.
+Aesthetics = ensuring that the program looks good when the person is playing.
 
 explaining 2 relevant implications
 
 Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program.
+Aesthetics = this is to make the game look we so the users might be more interested in playing.
 
 Addressing 2 relevant implications
 
 Functionality = I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also testing every stage of the game to ensure all bugs were fixed by the time the game was completed.
+
+Aesthetics = i provided different colors for the paddle and balss to make if look better and changed the size for a better look/play style. 
 
 discussing how the information from planning, testing and trialling of components assisted in the development of a high-quality outcome.
 
